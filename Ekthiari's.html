@@ -1,0 +1,211 @@
+
+<DOCTYPE html></DOCTYPE>
+<html lang ="en">
+  <body>
+    <style> 
+   body{
+       background-color: rgb(37, 35, 35);
+       transition: background-color .5s;
+        }
+  .sidenav{
+      height: 100%;
+      width: 0;
+      position: fixed;
+      z-index: 1;
+      top: 0;
+      left: 0;
+      background-color: #4d4949;
+      overflow-x: hidden;
+      transition: 0.8s;
+      padding-top: 60px;
+    }
+    .sidenav a{
+      padding: 8px 8px 8px 32px;
+      text-decoration: none;
+      font-size: 20px;
+      color: #818181;
+      display: block;
+      transition: 0.3s;
+    }
+    .sidenav a:hover{
+    color: #f1f1f1;
+    }  
+    
+    </style>
+    <style>
+    /* width */
+    ::-webkit-scrollbar {
+      width: 12px;
+    }
+
+    /* Track */
+    ::-webkit-scrollbar-track {
+      background: rgb(30, 29, 29); 
+      border-radius: 0px;
+    }
+    
+    /* Handle */
+    ::-webkit-scrollbar-thumb {
+      background: rgb(99, 80, 40); 
+      border-radius: 100px;
+    }
+
+    /* Handle on hover */
+    ::-webkit-scrollbar-thumb:hover {
+      background: #151313; 
+    }
+    </style>
+ <!-------------------------ANFANG Sitennavigation:-->
+          
+            <div id = "seitennaviHomepage" class="sidenav">
+              <a href="javascript:void(0)" class = "closebtn"onclick="closeNav()">&times;</a>
+              <a href="#">About</a>
+              <a href="#">moods</a>
+              <a href="#">personalize</a>
+              <a href="#">impressum</a>
+            </div>
+            <div id="seitennavicon"> 
+                  <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; </span>
+            </div>
+          <script>
+            function openNav() {
+              document.getElementById("seitennaviHomepage").style.width = "250px";
+              document.body.style.backgroundColor = "rgba(0,0,0,0.4)";
+
+              // Füge die "blurry"-Klasse zum Haupt-Container hinzu, um den Effekt zu aktivieren
+              document.getElementById("hauptinhalt").classList.add("blurry");    
+            }
+            
+              function closeNav() {
+              document.getElementById("seitennaviHomepage").style.width = "0";
+              document.body.style.backgroundColor = "white";
+              // Entferne die "blurry"-Klasse, um den Effekt rückgängig zu machen
+              document.getElementById("hauptinhalt").classList.remove("blurry");
+            }    
+          </script>
+          <script>
+              function scroll(){
+              document.getElementById("newcollection").style.width = "250px";
+              document.getElementById("controller").style.marginLeft = "250px";
+              } 
+          </script>
+          <!-------------------------ENDE Seitennavigation-->
+
+            <div id="hauptinhalt">
+              <img src="Emblem.jpg" alt="logikreis" 
+                style="width: 150px;
+                      border-radius: 100px;
+                      float: left;
+                      margin-right: 20px; 
+                      margin-bottom: 0px;"
+                      
+                      >
+                      
+                <br>
+
+                
+              <!-------------------------ANFANG REGISTERKARTE --> 
+            <style>
+            * {
+              box-sizing: border-box;
+            }
+
+            body {
+              margin-top: 0;
+              margin-bottom: 0;
+              padding: 0;
+            }
+
+            header {
+              background-color: #1e0808;
+              padding: 10px;
+              text-align: center;
+            }
+
+            /* Style the topnav */
+            ul.registerkarte {
+              display: flex;
+              list-style-type: none;
+              margin: 10;
+              padding: 1;
+              background-color: #333333;
+            }
+
+            /* Style links in topnav */
+            ul.registerkarte li a {
+              display: block;
+              color: #a3894e;
+              padding: 10px 15px;
+              text-decoration: none;
+            }
+
+            /* Change color on hover */
+            ul.registerkarte li a:hover {
+              background-color: #272525;
+              color: rgb(125, 88, 24);
+            }
+            </style>
+              <section> 
+              <nav>
+                <ul class ="registerkarte">
+                  <li><a href="#">M A I N</a></li>
+                  <li><a href="#">pinkpouder</a></li>
+                  <li><a href="#">golden rain</a></li>
+                  <li><a href="#">french lavender</a></li>
+                  <li><a href="#">ametist</a></li>
+                  <li><a href="#">antarctic horse</a></li>
+                  <li><a href="#">medinian evening</a></li>
+                </ul>
+              </nav>
+              <section> 
+              <!-------------------------ENDE REGISTERKARTE-->
+            <!-------------------------ANFANG new collection----------------------------------------------------------->
+            <br></br>
+            <br></br>
+            <h1>new collection</h1>
+
+            <div id = "newcollection" class="scrollernewcollection">
+              <img src="forks.png" alt=" weeklyspecial" width = "150" height=" 150">
+              <img src="set.jpg" alt=" weeklyspecial" width = "150" height=" 150">
+              <img src="set2.jpg" alt=" weeklyspecial" width = "150" height=" 150">
+              <img src="set.jpg" alt=" weeklyspecial" width = "150" height=" 150">
+              <br>*/hier scroll bar nach links und rechts für weekly special resp bsp anzeige/* 
+            </div>
+              <!-------------------------ENDE new collection-->
+              
+            <h2>moods:</h2><img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            <img src="set.jpg" alt=" mode1" width = "140" height=" 140">
+            
+            </div> 
+          </body>
+</html>

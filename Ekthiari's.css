@@ -1,0 +1,7 @@
+#hauptinhalt{
+    transition: filter 0.5s ease;
+}
+
+.blurry {
+    filter: blur(5px); /* Passe den Wert nach Wunsch an */
+}
